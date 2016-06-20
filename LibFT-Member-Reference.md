@@ -48,4 +48,4 @@ LibFT Member Reference
 
 ***
 
-# char *ft_atoi(char *str)
+#ft_atoi
