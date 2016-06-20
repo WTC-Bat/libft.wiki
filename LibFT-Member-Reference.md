@@ -11,15 +11,23 @@ LibFT Member Reference
     * ft_isdigit
     * ft_isprint
     * ft_itoa
+    * ft_memalloc
+    * ft_memccpy
+    * ft_memchr
+    * ft_memcmp
     * ...
-* Bonus Members
- * Functions
+* Bonus Members:
+ * Functions:
     * ft_lstdel
+    * ft_lstdelone
+    * ft_lstnew
     * ...
- * Structs
+ * Structs:
     * s_list
-* Added Members
- * Functions
+ * Typedefs:
+    * t_list
+* Added Members:
+ * Functions:
     * ft_appendc
     * ft_endswith
     * ft_indexof
@@ -29,5 +37,13 @@ LibFT Member Reference
     * ft_itobase
     * ft_lindexof
     * ...
+* Get_Next_Line Members:
+ * Macros:
+    * BUFF_SIZE
+ * Functions:
+    * get_next_line
+* FT_PrintF Members:
+ * Functions:
+    * ft_printf
 
 ***
