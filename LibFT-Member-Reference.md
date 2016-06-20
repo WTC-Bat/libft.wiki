@@ -3,7 +3,7 @@ LibFT Member Reference
 
 * Standard Members:
  * Functions:
-    * ft_atoi
+    * [ft_atoi]
     * ft_bzero
     * ft_isalnum
     * ft_isalpha
@@ -47,3 +47,5 @@ LibFT Member Reference
     * ft_printf
 
 ***
+
+* # char *ft_atoi(char *str)
