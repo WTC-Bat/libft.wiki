@@ -1,1 +1,1 @@
-Welcome to the libft wiki!
+LibFT Wiki
