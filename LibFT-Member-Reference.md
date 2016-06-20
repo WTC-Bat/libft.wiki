@@ -62,7 +62,6 @@
     * [ft_lstdel](#ft_lstdel)
     * [ft_lstdelone](#ft_lstdelone)
     * [ft_lstnew](#ft_lstnew)
-    * ...
  * Structs:
     * [s_list](#s_list)
  * Typedefs:
@@ -84,7 +83,6 @@
     * [ft_strlower](#ft_strlower)
     * [ft_strupper](#ft_strupper)
     * [ft_wcslen](#ft_wcslen)
-    * ...
 * Get_Next_Line Members:
  * Macros:
     * [BUFF_SIZE](#BUFF_SIZE)
