@@ -83,6 +83,7 @@
     * [ft_strlower](#ft_strlower)
     * [ft_strupper](#ft_strupper)
     * [ft_wcslen](#ft_wcslen)
+    * [ft_wordcnt](#ft_wordcnt)
 * Get_Next_Line Members:
  * Macros:
     * [BUFF_SIZE](#BUFF_SIZE)
@@ -252,6 +253,8 @@
 ###ft_strupper
 
 ###ft_wcslen
+
+###ft_wordcnt
 ***
 # Get_Next_Line Members
 ***
