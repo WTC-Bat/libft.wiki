@@ -78,6 +78,7 @@
     * [ft_lindexof](#ft_lindexof)
     * [ft_prependc](#ft_prependc)
     * [ft_putnbr_endl](#ft_putnbr_endl)
+    * [ft_splitcnt](#ft_splitcnt)
     * [ft_startswith](#ft_startswith)
     * [ft_strcmp_low](#ft_strcmp_low)
     * [ft_strlower](#ft_strlower)
@@ -243,6 +244,8 @@
 ###ft_prependc
 
 ###ft_putnbr_endl
+
+###ft_splitcnt
 
 ###ft_startswith
 
